@@ -365,6 +365,7 @@ An X server running on Windows is required for running Linux GUI apps on Windows
 - [nvright](https://github.com/johnright/nvright) - A low-latency Neovim GUI for Windows that runs `nvim` inside a WSL distro. Windows clipboard and drag and drop, and a new window in any installed distro. ![github project][githublogo]
 - [claude-code-wsl2-setup](https://github.com/congmnguyen/claude-code-wsl2-setup) - Claude Code setup for WSL2 + Windows Terminal: Codex delegation, screenshot paste as WSL paths, Windows notifications, LSP wiring, statusline, and safety/context hygiene hooks. ![github project][githublogo]
 - [kosa8](https://kosa8.com) - Commercial sandboxes for AI coding agents. On Windows 11 x86-64, `kosa8 wsl setup` installs its Linux engine into an Ubuntu WSL2 distribution and connects the Windows CLI to it, so agents run in sealed sandboxes that can be snapshotted and forked (preview).
+- [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) - Runs the Windows [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) desktop app's commands, files and terminal inside a WSL 2 distro, so the coding agent works in a POSIX login shell instead of PowerShell/cmd; confined commands run under `bubblewrap` in a `systemd` user scope inside the distro (fail closed without `bwrap`), file access goes straight to ext4, and the distro runs no service and opens no port. ![github project][githublogo]
 
 #### Miscellaneous Tools
 
