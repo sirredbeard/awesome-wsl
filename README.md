@@ -426,6 +426,8 @@ An X server running on Windows is required for running Linux GUI apps on Windows
 - [Awesome Shell](https://github.com/alebcay/awesome-shell)
 - [Awesome Powershell](https://github.com/janikvonrotz/awesome-powershell)
 - [Awesome Linux](https://github.com/aleksandar-todorovic/awesome-linux)
+- [Awesome Dev Tools](https://github.com/open-lists/awesome-dev-tools)
+- [Awesome Local Dev](https://github.com/open-lists/awesome-local-dev)
 
 More [![Awesome][awesomelogo]](https://awesome.re) lists. ![github project][githublogo]
 
