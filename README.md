@@ -366,6 +366,7 @@ An X server running on Windows is required for running Linux GUI apps on Windows
 - [claude-code-wsl2-setup](https://github.com/congmnguyen/claude-code-wsl2-setup) - Claude Code setup for WSL2 + Windows Terminal: Codex delegation, screenshot paste as WSL paths, Windows notifications, LSP wiring, statusline, and safety/context hygiene hooks. ![github project][githublogo]
 - [kosa8](https://kosa8.com) - Commercial sandboxes for AI coding agents. On Windows 11 x86-64, `kosa8 wsl setup` installs its Linux engine into an Ubuntu WSL2 distribution and connects the Windows CLI to it, so agents run in sealed sandboxes that can be snapshotted and forked (preview).
 - [Adar](https://adargit.com/git-gui-for-windows) - A Windows® Git GUI that opens repositories inside WSL and runs Git in the distribution, using its hooks and SSH agent.
+- [anclav](https://github.com/anclav-dev/anclav) - Open-source (AGPL-3.0) Rust desktop app and CLI that runs AI coding agents (Claude Code, Codex, Antigravity, OpenCode) inside isolated Debian 13 microVMs on Windows® 11 via WSL2 + nested KVM, with fail-closed per-workspace networking (WireGuard, SOCKS5, HTTP, SSH, Tor), BLAKE3 project sync, and an isolated built-in browser. ![github project][githublogo]
 
 #### Miscellaneous Tools
 
