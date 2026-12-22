@@ -358,6 +358,7 @@ An X server running on Windows is required for running Linux GUI apps on Windows
 - [wip](https://github.com/slidict/wip) - A native CLI that brings dip-like development workflows to Microsoft WSL Containers (WSLC).
 - [Portable Linux in a Box](https://github.com/aivrar/portable-linux-in-a-box) - A ~252 KB C launcher that packages Linux web UIs, CLIs and dev servers as double-click Windows apps, auto-detecting WSL2 with QEMU/WHPX fallbacks. ![github project][githublogo]
 - - [hvcam](https://github.com/santleme/hvcam) - Stream a Windows webcam into WSL2 over Hyper-V sockets via Media Foundation — no kernel rebuild or usbipd required. ![github project][githublogo]
+- [reclaimdev](https://github.com/Mayanknishad9/reclaimdev) - A CLI that reports the size of WSL and Docker Desktop virtual disks and developer caches, and can compact a distro's `.vhdx`. ![github project][githublogo]
 
 #### WSL-Specific Development Tools
 
