@@ -288,6 +288,7 @@ Unofficial distributions must be installed manually or with tools listed below. 
 - [DevuanWSL](https://github.com/VPraharsha03/DevuanWSL) - Devuan Linux as a WSL Distro. Devuan is a Debian variant without the complexities and dependencies of systemd. ![github project][githublogo]
 - [ManjaroWSL2](https://github.com/sileshn/ManjaroWSL2) - Manjaro as a WSL2 distro based on wsldl. ![github project][githublogo]
 - [WSLackware](https://github.com/Mohsens22/WSLackware) - Slackware as a WSL distro. ![github project][githublogo]
+- [astra-wsl-builder](https://github.com/doefimov/astra-wsl-builder/blob/master/README.en.md) - Prebuilt `.wsl` images and build scripts for Astra Linux® 1.7 and 1.8 on WSL 2 (x86-64).
 
 ## WSL Tools
 
