@@ -329,6 +329,7 @@ An X server running on Windows is required for running Linux GUI apps on Windows
 - [WSL Manager](https://github.com/bostrot/wsl2-distro-manager) - Free, open-source GUI for WSL: install distros from a catalogue or any Docker image, copy, move, back up and compact them, edit `.wslconfig`, mount disks, manage a remote host's WSL over SSH; optional AI assistant and MCP server. Also manages native Linux VMs on macOS. ![github project][githublogo]
 - [WSL UI](https://github.com/octasoft-ltd/wsl-ui) - A lightweight desktop application for managing WSL distributions built with Tauri. ![github project][githublogo]
 - [WSL Dashboard](https://github.com/owu/wsl-dashboard) - A modern, lightweight GUI dashboard for managing WSL distributions. ![github project][githublogo]
+- [Distrodeck](https://github.com/marcelo-roman/distrodeck) - A Windows 11 app that shows the memory and CPU of WSL by project and container, backs up distributions and files, and cleans caches and the virtual disk. ![github project][githublogo]
 
 #### WSL Utilities
 
